@@ -1,0 +1,27 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: aliceblue;
+    text-align: center;
+    padding: 30px;
+}
+h1 {
+    color: blue;
+}
+input {
+    padding: 8px;
+    margin: 5px;
+    border: 2px solid teal;
+    border-radius: 6px;
+    width: 220px;
+}
+button {
+    background: navy;
+    color: antiquewhite;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#timer {
+    color: aquamarine;
+}
